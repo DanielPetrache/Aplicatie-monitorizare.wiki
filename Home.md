@@ -4,4 +4,4 @@ This desktop application was build using TkInter, Python's default GUI package. 
 
 1. The main application window
 
-![](https://imgur.com/ADBNOYY)
+![](https://github.com/DanielPetrache/Aplicatie-monitorizare/blob/main/MainWindow.png)
