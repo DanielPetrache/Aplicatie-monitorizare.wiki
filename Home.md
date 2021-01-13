@@ -8,4 +8,6 @@ This desktop application was build using TkInter, Python's default GUI package. 
 
 From here the user can choose to activate the indoor tracking algorithm, the outdoor one, or to close the application. Regardless of choosing the indoor one, or the outdoor one, the application will present the user with the following windows:
 
-2. ![](https://github.com/DanielPetrache/Aplicatie-monitorizare/blob/main/3D_Graph.png)
+2. The 3D graph window
+
+![](https://github.com/DanielPetrache/Aplicatie-monitorizare/blob/main/3D_Graph.png)
