@@ -11,3 +11,5 @@ From here the user can choose to activate the indoor tracking algorithm, the out
 2. The 3D graph window
 
 ![](https://github.com/DanielPetrache/Aplicatie-monitorizare/blob/main/3D_Graph.png)
+
+Here the user can see a 3D graph which shows's the system's position in 3D space relative to it's starting position, data regarding it's speed on the North, East, Down axis, and at the bottom part of the window a warning message in case obstacle's are detected on the sides of the system.
